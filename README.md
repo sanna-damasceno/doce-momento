@@ -176,7 +176,7 @@ A configuração utiliza dois contêineres:
 O banco de dados utiliza:
 - Usuário: `postgres`
 - Banco: `docemomento`
-- Senha: `postgres`
+- Senha: definida no arquivo de configuração do Docker.
 
 A aplicação utiliza a seguinte URL de conexão dentro da rede Docker:
 
